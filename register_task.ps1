@@ -1,7 +1,7 @@
-# Registers a Windows scheduled task that runs outage_sync.py every 30 minutes.
+# Registers a Windows scheduled task that runs outage_sync.py every 120 minutes (-EveryMinutes N to change).
 # Run from this folder in a normal (non-admin) PowerShell:  .\register_task.ps1
 param(
-    [int]$EveryMinutes = 30,
+    [int]$EveryMinutes = 120,
     [string]$TaskName = "Chernihivoblenergo Outage Sync"
 )
 

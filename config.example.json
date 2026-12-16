@@ -1,0 +1,10 @@
+{
+  "queue": "1.1",
+  "location": "",
+  "calendar_id": "primary",
+  "reminder_minutes": 30,
+  "attendees": [],
+  "send_updates": "none",
+  "telegram_channel": "chernigivoblenergo",
+  "street_id": 0
+}

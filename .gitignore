@@ -1,4 +1,14 @@
+# Personal settings and secrets: never commit
+config.json
 credentials.json
 token.json
+service_account.json
+
+# Generated at runtime
 outage_sync.log
+last_schedule.json
 __pycache__/
+.venv/
+
+# Local scratch
+Claude outputs/
